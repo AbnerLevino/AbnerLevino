@@ -4,7 +4,7 @@
 
 ---
 
-## 👨‍💻 Sobre mim
+## 👨‍💻 About Me
 
 Atualmente, direciono meus estudos para Java e Spring Boot, aplicando conhecimentos de programação, bancos de dados e arquitetura de software em projetos práticos.
 
@@ -14,21 +14,21 @@ Busco aprimorar continuamente minhas habilidades técnicas e desenvolver soluç�
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+## 🛠️ Technologies and Tools
 
-### 🎯 Foco atual
+### 🎯 Current Focus
 
 <div align="left">
   <img src="https://skillicons.dev/icons?i=java,spring,mysql,postgres,git,github" />
 </div>
 
-### 💻 Tecnologias utilizadas em projetos
+### 💻 Technologies used in projects
 
 <div align="left">
   <img src="https://skillicons.dev/icons?i=cs,dotnet,react,ts,vite,supabase,sqlite,electron,html,css" />
 </div>
 
-### 🔧 Ferramentas
+### 🔧 Tools
 
 <div align="left">
   <img src="https://skillicons.dev/icons?i=idea,vscode,visualstudio,figma,postman" />
@@ -36,7 +36,7 @@ Busco aprimorar continuamente minhas habilidades técnicas e desenvolver soluç�
 
 ---
 
-## 💻 Projetos em destaque
+## 💻 Featured Projects
 
 ### 01. Automaxion
 
